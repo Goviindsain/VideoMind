@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.cache/
+data/
+*.mp3
+*.m4a
+*.wav
+.DS_Store
+.streamlit/secrets.toml
