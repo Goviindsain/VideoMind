@@ -7,7 +7,7 @@ chat-able knowledge base. It downloads the audio, transcribes it with OpenAI
 Whisper, embeds the transcript into a FAISS vector store, and answers your
 questions with GPT — grounded in the exact passages from the video.
 
-![VideoMind screenshot](docs/VideoMind.png)
+![VideoMind screenshot](docs/videoMind.png)
 
 ---
 
@@ -65,6 +65,8 @@ VideoMind/
 ├── .env.example
 ├── .gitignore
 ├── README.md
+├── docs/
+│   └── videoMind.png         # Screenshot used in this README
 ├── src/
 │   ├── __init__.py
 │   ├── config.py
